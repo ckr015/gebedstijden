@@ -2,28 +2,8 @@
  "city": "Konya",
  "cityId": 9676,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-01",
+ "fetched": "2026-12-03",
  "days": [
-  {
-   "date": "2026-11-29",
-   "fajr": "06:12",
-   "sunrise": "07:38",
-   "dhuhr": "12:43",
-   "asr": "15:17",
-   "maghrib": "17:39",
-   "isha": "18:59",
-   "hijri": "20 Cemaziyelahir 1448"
-  },
-  {
-   "date": "2026-11-30",
-   "fajr": "06:13",
-   "sunrise": "07:39",
-   "dhuhr": "12:44",
-   "asr": "15:17",
-   "maghrib": "17:39",
-   "isha": "18:59",
-   "hijri": "21 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-01",
    "fajr": "06:13",
@@ -333,6 +313,26 @@
    "maghrib": "17:47",
    "isha": "19:09",
    "hijri": "22 Recep 1448"
+  },
+  {
+   "date": "2027-01-01",
+   "fajr": "06:32",
+   "sunrise": "07:59",
+   "dhuhr": "12:58",
+   "asr": "15:27",
+   "maghrib": "17:48",
+   "isha": "19:10",
+   "hijri": "23 Recep 1448"
+  },
+  {
+   "date": "2027-01-02",
+   "fajr": "06:32",
+   "sunrise": "07:59",
+   "dhuhr": "12:59",
+   "asr": "15:28",
+   "maghrib": "17:49",
+   "isha": "19:10",
+   "hijri": "24 Recep 1448"
   }
  ]
 }

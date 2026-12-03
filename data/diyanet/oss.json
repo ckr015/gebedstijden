@@ -2,28 +2,8 @@
  "city": "Oss",
  "cityId": 13907,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-01",
+ "fetched": "2026-12-03",
  "days": [
-  {
-   "date": "2026-11-29",
-   "fajr": "06:17",
-   "sunrise": "08:12",
-   "dhuhr": "12:31",
-   "asr": "14:18",
-   "maghrib": "16:40",
-   "isha": "18:21",
-   "hijri": "20 Cemaziyelahir 1448"
-  },
-  {
-   "date": "2026-11-30",
-   "fajr": "06:18",
-   "sunrise": "08:13",
-   "dhuhr": "12:31",
-   "asr": "14:18",
-   "maghrib": "16:39",
-   "isha": "18:21",
-   "hijri": "21 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-01",
    "fajr": "06:20",
@@ -333,6 +313,26 @@
    "maghrib": "16:43",
    "isha": "18:28",
    "hijri": "22 Recep 1448"
+  },
+  {
+   "date": "2027-01-01",
+   "fajr": "06:40",
+   "sunrise": "08:38",
+   "dhuhr": "12:46",
+   "asr": "14:25",
+   "maghrib": "16:44",
+   "isha": "18:28",
+   "hijri": "23 Recep 1448"
+  },
+  {
+   "date": "2027-01-02",
+   "fajr": "06:41",
+   "sunrise": "08:38",
+   "dhuhr": "12:47",
+   "asr": "14:26",
+   "maghrib": "16:45",
+   "isha": "18:29",
+   "hijri": "24 Recep 1448"
   }
  ]
 }
