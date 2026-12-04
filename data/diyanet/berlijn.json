@@ -2,18 +2,8 @@
  "city": "Berlijn",
  "cityId": 11002,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "days": [
-  {
-   "date": "2026-12-01",
-   "fajr": "05:49",
-   "sunrise": "07:47",
-   "dhuhr": "12:00",
-   "asr": "13:43",
-   "maghrib": "16:04",
-   "isha": "17:48",
-   "hijri": "22 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-02",
    "fajr": "05:51",
@@ -333,6 +323,16 @@
    "maghrib": "16:10",
    "isha": "17:56",
    "hijri": "24 Recep 1448"
+  },
+  {
+   "date": "2027-01-03",
+   "fajr": "06:10",
+   "sunrise": "08:10",
+   "dhuhr": "12:16",
+   "asr": "13:52",
+   "maghrib": "16:11",
+   "isha": "17:57",
+   "hijri": "25 Recep 1448"
   }
  ]
 }

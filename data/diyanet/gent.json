@@ -2,18 +2,8 @@
  "city": "Gent",
  "cityId": 11916,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "days": [
-  {
-   "date": "2026-12-01",
-   "fajr": "06:26",
-   "sunrise": "08:19",
-   "dhuhr": "12:39",
-   "asr": "14:28",
-   "maghrib": "16:49",
-   "isha": "18:29",
-   "hijri": "22 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-02",
    "fajr": "06:27",
@@ -333,6 +323,16 @@
    "maghrib": "16:56",
    "isha": "18:38",
    "hijri": "24 Recep 1448"
+  },
+  {
+   "date": "2027-01-03",
+   "fajr": "06:47",
+   "sunrise": "08:41",
+   "dhuhr": "12:54",
+   "asr": "14:37",
+   "maghrib": "16:57",
+   "isha": "18:39",
+   "hijri": "25 Recep 1448"
   }
  ]
 }

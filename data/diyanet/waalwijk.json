@@ -2,18 +2,8 @@
  "city": "Waalwijk",
  "cityId": 13965,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-03",
+ "fetched": "2026-12-04",
  "days": [
-  {
-   "date": "2026-12-01",
-   "fajr": "06:21",
-   "sunrise": "08:16",
-   "dhuhr": "12:34",
-   "asr": "14:19",
-   "maghrib": "16:41",
-   "isha": "18:22",
-   "hijri": "22 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-02",
    "fajr": "06:23",
@@ -333,6 +323,16 @@
    "maghrib": "16:48",
    "isha": "18:31",
    "hijri": "24 Recep 1448"
+  },
+  {
+   "date": "2027-01-03",
+   "fajr": "06:42",
+   "sunrise": "08:39",
+   "dhuhr": "12:49",
+   "asr": "14:29",
+   "maghrib": "16:49",
+   "isha": "18:32",
+   "hijri": "25 Recep 1448"
   }
  ]
 }
