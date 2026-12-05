@@ -2,18 +2,8 @@
  "city": "İstanbul",
  "cityId": 9541,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "days": [
-  {
-   "date": "2026-12-02",
-   "fajr": "06:32",
-   "sunrise": "08:03",
-   "dhuhr": "12:58",
-   "asr": "15:22",
-   "maghrib": "17:43",
-   "isha": "19:09",
-   "hijri": "23 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-03",
    "fajr": "06:33",
@@ -333,6 +323,16 @@
    "maghrib": "17:54",
    "isha": "19:21",
    "hijri": "25 Recep 1448"
+  },
+  {
+   "date": "2027-01-04",
+   "fajr": "06:51",
+   "sunrise": "08:22",
+   "dhuhr": "13:14",
+   "asr": "15:34",
+   "maghrib": "17:55",
+   "isha": "19:21",
+   "hijri": "26 Recep 1448"
   }
  ]
 }

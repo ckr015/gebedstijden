@@ -2,18 +2,8 @@
  "city": "Hilversum",
  "cityId": 13708,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "days": [
-  {
-   "date": "2026-12-02",
-   "fajr": "06:23",
-   "sunrise": "08:20",
-   "dhuhr": "12:34",
-   "asr": "14:16",
-   "maghrib": "16:37",
-   "isha": "18:21",
-   "hijri": "23 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-03",
    "fajr": "06:24",
@@ -333,6 +323,16 @@
    "maghrib": "16:46",
    "isha": "18:31",
    "hijri": "25 Recep 1448"
+  },
+  {
+   "date": "2027-01-04",
+   "fajr": "06:43",
+   "sunrise": "08:41",
+   "dhuhr": "12:49",
+   "asr": "14:27",
+   "maghrib": "16:47",
+   "isha": "18:32",
+   "hijri": "26 Recep 1448"
   }
  ]
 }

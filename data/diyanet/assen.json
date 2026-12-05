@@ -2,18 +2,8 @@
  "city": "Assen",
  "cityId": 13910,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "days": [
-  {
-   "date": "2026-12-02",
-   "fajr": "06:19",
-   "sunrise": "08:18",
-   "dhuhr": "12:28",
-   "asr": "14:07",
-   "maghrib": "16:28",
-   "isha": "18:14",
-   "hijri": "23 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-03",
    "fajr": "06:20",
@@ -333,6 +323,16 @@
    "maghrib": "16:36",
    "isha": "18:24",
    "hijri": "25 Recep 1448"
+  },
+  {
+   "date": "2027-01-04",
+   "fajr": "06:38",
+   "sunrise": "08:40",
+   "dhuhr": "12:43",
+   "asr": "14:18",
+   "maghrib": "16:37",
+   "isha": "18:25",
+   "hijri": "26 Recep 1448"
   }
  ]
 }
