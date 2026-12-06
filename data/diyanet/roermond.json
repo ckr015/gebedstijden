@@ -2,18 +2,8 @@
  "city": "Roermond",
  "cityId": 13884,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "days": [
-  {
-   "date": "2026-12-03",
-   "fajr": "06:19",
-   "sunrise": "08:13",
-   "dhuhr": "12:31",
-   "asr": "14:17",
-   "maghrib": "16:38",
-   "isha": "18:19",
-   "hijri": "24 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-04",
    "fajr": "06:20",
@@ -333,6 +323,16 @@
    "maghrib": "16:48",
    "isha": "18:30",
    "hijri": "26 Recep 1448"
+  },
+  {
+   "date": "2027-01-05",
+   "fajr": "06:38",
+   "sunrise": "08:33",
+   "dhuhr": "12:46",
+   "asr": "14:30",
+   "maghrib": "16:50",
+   "isha": "18:31",
+   "hijri": "27 Recep 1448"
   }
  ]
 }

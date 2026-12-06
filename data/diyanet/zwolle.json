@@ -2,18 +2,8 @@
  "city": "Zwolle",
  "cityId": 13881,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "days": [
-  {
-   "date": "2026-12-03",
-   "fajr": "06:21",
-   "sunrise": "08:19",
-   "dhuhr": "12:30",
-   "asr": "14:11",
-   "maghrib": "16:31",
-   "isha": "18:16",
-   "hijri": "24 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-04",
    "fajr": "06:22",
@@ -333,6 +323,16 @@
    "maghrib": "16:42",
    "isha": "18:27",
    "hijri": "26 Recep 1448"
+  },
+  {
+   "date": "2027-01-05",
+   "fajr": "06:39",
+   "sunrise": "08:39",
+   "dhuhr": "12:46",
+   "asr": "14:23",
+   "maghrib": "16:43",
+   "isha": "18:28",
+   "hijri": "27 Recep 1448"
   }
  ]
 }

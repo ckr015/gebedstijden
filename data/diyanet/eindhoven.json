@@ -2,18 +2,8 @@
  "city": "Eindhoven",
  "cityId": 13978,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "days": [
-  {
-   "date": "2026-12-03",
-   "fajr": "06:22",
-   "sunrise": "08:16",
-   "dhuhr": "12:33",
-   "asr": "14:18",
-   "maghrib": "16:39",
-   "isha": "18:21",
-   "hijri": "24 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-04",
    "fajr": "06:23",
@@ -333,6 +323,16 @@
    "maghrib": "16:50",
    "isha": "18:32",
    "hijri": "26 Recep 1448"
+  },
+  {
+   "date": "2027-01-05",
+   "fajr": "06:40",
+   "sunrise": "08:36",
+   "dhuhr": "12:48",
+   "asr": "14:31",
+   "maghrib": "16:51",
+   "isha": "18:33",
+   "hijri": "27 Recep 1448"
   }
  ]
 }
