@@ -2,18 +2,8 @@
  "city": "Alphen aan den Rijn",
  "cityId": 13909,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "days": [
-  {
-   "date": "2026-12-04",
-   "fajr": "06:27",
-   "sunrise": "08:24",
-   "dhuhr": "12:36",
-   "asr": "14:18",
-   "maghrib": "16:39",
-   "isha": "18:22",
-   "hijri": "25 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-05",
    "fajr": "06:28",
@@ -333,6 +323,16 @@
    "maghrib": "16:50",
    "isha": "18:35",
    "hijri": "27 Recep 1448"
+  },
+  {
+   "date": "2027-01-06",
+   "fajr": "06:44",
+   "sunrise": "08:42",
+   "dhuhr": "12:52",
+   "asr": "14:32",
+   "maghrib": "16:52",
+   "isha": "18:36",
+   "hijri": "28 Recep 1448"
   }
  ]
 }
