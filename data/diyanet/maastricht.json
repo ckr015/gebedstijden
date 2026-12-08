@@ -2,18 +2,8 @@
  "city": "Maastricht",
  "cityId": 13904,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-08",
  "days": [
-  {
-   "date": "2026-12-05",
-   "fajr": "06:22",
-   "sunrise": "08:15",
-   "dhuhr": "12:33",
-   "asr": "14:19",
-   "maghrib": "16:40",
-   "isha": "18:20",
-   "hijri": "26 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-06",
    "fajr": "06:23",
@@ -333,6 +323,16 @@
    "maghrib": "16:54",
    "isha": "18:34",
    "hijri": "28 Recep 1448"
+  },
+  {
+   "date": "2027-01-07",
+   "fajr": "06:38",
+   "sunrise": "08:32",
+   "dhuhr": "12:48",
+   "asr": "14:34",
+   "maghrib": "16:55",
+   "isha": "18:35",
+   "hijri": "29 Recep 1448"
   }
  ]
 }
