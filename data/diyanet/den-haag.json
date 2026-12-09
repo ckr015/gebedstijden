@@ -2,18 +2,8 @@
  "city": "Den Haag",
  "cityId": 13956,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "days": [
-  {
-   "date": "2026-12-06",
-   "fajr": "06:31",
-   "sunrise": "08:28",
-   "dhuhr": "12:39",
-   "asr": "14:19",
-   "maghrib": "16:39",
-   "isha": "18:23",
-   "hijri": "27 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-07",
    "fajr": "06:32",
@@ -333,6 +323,16 @@
    "maghrib": "16:55",
    "isha": "18:39",
    "hijri": "29 Recep 1448"
+  },
+  {
+   "date": "2027-01-08",
+   "fajr": "06:45",
+   "sunrise": "08:42",
+   "dhuhr": "12:54",
+   "asr": "14:36",
+   "maghrib": "16:56",
+   "isha": "18:40",
+   "hijri": "30 Recep 1448"
   }
  ]
 }
