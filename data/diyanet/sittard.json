@@ -2,18 +2,8 @@
  "city": "Sittard",
  "cityId": 13949,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "days": [
-  {
-   "date": "2026-12-07",
-   "fajr": "06:24",
-   "sunrise": "08:18",
-   "dhuhr": "12:33",
-   "asr": "14:18",
-   "maghrib": "16:38",
-   "isha": "18:19",
-   "hijri": "28 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-08",
    "fajr": "06:25",
@@ -333,6 +323,16 @@
    "maghrib": "16:55",
    "isha": "18:35",
    "hijri": "30 Recep 1448"
+  },
+  {
+   "date": "2027-01-09",
+   "fajr": "06:37",
+   "sunrise": "08:31",
+   "dhuhr": "12:48",
+   "asr": "14:35",
+   "maghrib": "16:56",
+   "isha": "18:36",
+   "hijri": "1 Şaban 1448"
   }
  ]
 }
