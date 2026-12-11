@@ -2,18 +2,8 @@
  "city": "Den Bosch",
  "cityId": 13886,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "days": [
-  {
-   "date": "2026-12-08",
-   "fajr": "06:28",
-   "sunrise": "08:24",
-   "dhuhr": "12:35",
-   "asr": "14:16",
-   "maghrib": "16:36",
-   "isha": "18:20",
-   "hijri": "29 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-09",
    "fajr": "06:29",
@@ -333,6 +323,16 @@
    "maghrib": "16:55",
    "isha": "18:37",
    "hijri": "1 Şaban 1448"
+  },
+  {
+   "date": "2027-01-10",
+   "fajr": "06:40",
+   "sunrise": "08:36",
+   "dhuhr": "12:51",
+   "asr": "14:36",
+   "maghrib": "16:56",
+   "isha": "18:39",
+   "hijri": "2 Şaban 1448"
   }
  ]
 }

@@ -2,18 +2,8 @@
  "city": "Purmerend",
  "cityId": 13945,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "days": [
-  {
-   "date": "2026-12-08",
-   "fajr": "06:31",
-   "sunrise": "08:30",
-   "dhuhr": "12:37",
-   "asr": "14:14",
-   "maghrib": "16:34",
-   "isha": "18:19",
-   "hijri": "29 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-09",
    "fajr": "06:32",
@@ -333,6 +323,16 @@
    "maghrib": "16:53",
    "isha": "18:37",
    "hijri": "1 Şaban 1448"
+  },
+  {
+   "date": "2027-01-10",
+   "fajr": "06:43",
+   "sunrise": "08:41",
+   "dhuhr": "12:52",
+   "asr": "14:33",
+   "maghrib": "16:54",
+   "isha": "18:39",
+   "hijri": "2 Şaban 1448"
   }
  ]
 }

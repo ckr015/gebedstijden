@@ -2,18 +2,8 @@
  "city": "Arnhem",
  "cityId": 13894,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "days": [
-  {
-   "date": "2026-12-08",
-   "fajr": "06:26",
-   "sunrise": "08:24",
-   "dhuhr": "12:33",
-   "asr": "14:13",
-   "maghrib": "16:33",
-   "isha": "18:17",
-   "hijri": "29 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-09",
    "fajr": "06:27",
@@ -333,6 +323,16 @@
    "maghrib": "16:51",
    "isha": "18:35",
    "hijri": "1 Şaban 1448"
+  },
+  {
+   "date": "2027-01-10",
+   "fajr": "06:38",
+   "sunrise": "08:34",
+   "dhuhr": "12:49",
+   "asr": "14:32",
+   "maghrib": "16:53",
+   "isha": "18:36",
+   "hijri": "2 Şaban 1448"
   }
  ]
 }

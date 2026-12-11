@@ -2,18 +2,8 @@
  "city": "Bergen op Zoom",
  "cityId": 13888,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "days": [
-  {
-   "date": "2026-12-08",
-   "fajr": "06:32",
-   "sunrise": "08:28",
-   "dhuhr": "12:40",
-   "asr": "14:21",
-   "maghrib": "16:41",
-   "isha": "18:24",
-   "hijri": "29 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-09",
    "fajr": "06:33",
@@ -333,6 +323,16 @@
    "maghrib": "17:00",
    "isha": "18:42",
    "hijri": "1 Şaban 1448"
+  },
+  {
+   "date": "2027-01-10",
+   "fajr": "06:44",
+   "sunrise": "08:39",
+   "dhuhr": "12:55",
+   "asr": "14:41",
+   "maghrib": "17:01",
+   "isha": "18:43",
+   "hijri": "2 Şaban 1448"
   }
  ]
 }
