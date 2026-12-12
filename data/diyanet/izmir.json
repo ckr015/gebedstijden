@@ -2,18 +2,8 @@
  "city": "İzmir",
  "cityId": 9560,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:42",
-   "sunrise": "08:10",
-   "dhuhr": "13:09",
-   "asr": "15:37",
-   "maghrib": "17:58",
-   "isha": "19:20",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:43",
@@ -333,6 +323,16 @@
    "maghrib": "18:16",
    "isha": "19:37",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:55",
+   "sunrise": "08:22",
+   "dhuhr": "13:24",
+   "asr": "15:55",
+   "maghrib": "18:17",
+   "isha": "19:38",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

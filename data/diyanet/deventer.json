@@ -2,18 +2,8 @@
  "city": "Deventer",
  "cityId": 13974,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:26",
-   "sunrise": "08:25",
-   "dhuhr": "12:33",
-   "asr": "14:10",
-   "maghrib": "16:30",
-   "isha": "18:15",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:27",
@@ -333,6 +323,16 @@
    "maghrib": "16:50",
    "isha": "18:34",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:37",
+   "sunrise": "08:34",
+   "dhuhr": "12:48",
+   "asr": "14:31",
+   "maghrib": "16:52",
+   "isha": "18:35",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

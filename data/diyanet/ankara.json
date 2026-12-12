@@ -2,18 +2,8 @@
  "city": "Ankara",
  "cityId": 9206,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:21",
-   "sunrise": "07:51",
-   "dhuhr": "12:46",
-   "asr": "15:09",
-   "maghrib": "17:30",
-   "isha": "18:55",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:22",
@@ -333,6 +323,16 @@
    "maghrib": "17:49",
    "isha": "19:13",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:34",
+   "sunrise": "08:03",
+   "dhuhr": "13:01",
+   "asr": "15:28",
+   "maghrib": "17:50",
+   "isha": "19:13",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

@@ -2,18 +2,8 @@
  "city": "Amersfoort",
  "cityId": 13876,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:29",
-   "sunrise": "08:28",
-   "dhuhr": "12:36",
-   "asr": "14:14",
-   "maghrib": "16:34",
-   "isha": "18:18",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:30",
@@ -333,6 +323,16 @@
    "maghrib": "16:54",
    "isha": "18:37",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:40",
+   "sunrise": "08:37",
+   "dhuhr": "12:51",
+   "asr": "14:34",
+   "maghrib": "16:55",
+   "isha": "18:39",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

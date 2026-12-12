@@ -2,18 +2,8 @@
  "city": "Enschede",
  "cityId": 13883,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:23",
-   "sunrise": "08:22",
-   "dhuhr": "12:30",
-   "asr": "14:08",
-   "maghrib": "16:27",
-   "isha": "18:12",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:24",
@@ -333,6 +323,16 @@
    "maghrib": "16:48",
    "isha": "18:31",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:34",
+   "sunrise": "08:31",
+   "dhuhr": "12:45",
+   "asr": "14:28",
+   "maghrib": "16:49",
+   "isha": "18:33",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

@@ -2,18 +2,8 @@
  "city": "Antwerpen",
  "cityId": 11914,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:32",
-   "sunrise": "08:27",
-   "dhuhr": "12:39",
-   "asr": "14:22",
-   "maghrib": "16:42",
-   "isha": "18:24",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:33",
@@ -333,6 +323,16 @@
    "maghrib": "17:02",
    "isha": "18:43",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:43",
+   "sunrise": "08:36",
+   "dhuhr": "12:55",
+   "asr": "14:42",
+   "maghrib": "17:04",
+   "isha": "18:44",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

@@ -2,18 +2,8 @@
  "city": "Den Helder",
  "cityId": 13714,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:33",
-   "sunrise": "08:34",
-   "dhuhr": "12:38",
-   "asr": "14:13",
-   "maghrib": "16:32",
-   "isha": "18:19",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:34",
@@ -333,6 +323,16 @@
    "maghrib": "16:53",
    "isha": "18:39",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:44",
+   "sunrise": "08:43",
+   "dhuhr": "12:54",
+   "asr": "14:33",
+   "maghrib": "16:54",
+   "isha": "18:40",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }

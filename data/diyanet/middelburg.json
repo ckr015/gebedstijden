@@ -2,18 +2,8 @@
  "city": "Middelburg",
  "cityId": 13885,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "days": [
-  {
-   "date": "2026-12-09",
-   "fajr": "06:35",
-   "sunrise": "08:31",
-   "dhuhr": "12:43",
-   "asr": "14:24",
-   "maghrib": "16:44",
-   "isha": "18:27",
-   "hijri": "30 Cemaziyelahir 1448"
-  },
   {
    "date": "2026-12-10",
    "fajr": "06:36",
@@ -333,6 +323,16 @@
    "maghrib": "17:04",
    "isha": "18:46",
    "hijri": "2 Şaban 1448"
+  },
+  {
+   "date": "2027-01-11",
+   "fajr": "06:46",
+   "sunrise": "08:41",
+   "dhuhr": "12:58",
+   "asr": "14:44",
+   "maghrib": "17:06",
+   "isha": "18:47",
+   "hijri": "3 Şaban 1448"
   }
  ]
 }
