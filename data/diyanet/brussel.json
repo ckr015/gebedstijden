@@ -2,18 +2,8 @@
  "city": "Brussel",
  "cityId": 11915,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "days": [
-  {
-   "date": "2026-12-10",
-   "fajr": "06:32",
-   "sunrise": "08:26",
-   "dhuhr": "12:40",
-   "asr": "14:24",
-   "maghrib": "16:44",
-   "isha": "18:25",
-   "hijri": "1 Recep 1448"
-  },
   {
    "date": "2026-12-11",
    "fajr": "06:33",
@@ -333,6 +323,16 @@
    "maghrib": "17:06",
    "isha": "18:45",
    "hijri": "3 Şaban 1448"
+  },
+  {
+   "date": "2027-01-12",
+   "fajr": "06:42",
+   "sunrise": "08:34",
+   "dhuhr": "12:56",
+   "asr": "14:45",
+   "maghrib": "17:07",
+   "isha": "18:46",
+   "hijri": "4 Şaban 1448"
   }
  ]
 }

@@ -2,18 +2,8 @@
  "city": "Delft",
  "cityId": 13874,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "days": [
-  {
-   "date": "2026-12-10",
-   "fajr": "06:34",
-   "sunrise": "08:32",
-   "dhuhr": "12:40",
-   "asr": "14:19",
-   "maghrib": "16:38",
-   "isha": "18:23",
-   "hijri": "1 Recep 1448"
-  },
   {
    "date": "2026-12-11",
    "fajr": "06:35",
@@ -333,6 +323,16 @@
    "maghrib": "17:00",
    "isha": "18:43",
    "hijri": "3 Şaban 1448"
+  },
+  {
+   "date": "2027-01-12",
+   "fajr": "06:44",
+   "sunrise": "08:40",
+   "dhuhr": "12:56",
+   "asr": "14:40",
+   "maghrib": "17:02",
+   "isha": "18:44",
+   "hijri": "4 Şaban 1448"
   }
  ]
 }

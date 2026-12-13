@@ -2,18 +2,8 @@
  "city": "Kayseri",
  "cityId": 9620,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "days": [
-  {
-   "date": "2026-12-10",
-   "fajr": "06:10",
-   "sunrise": "07:38",
-   "dhuhr": "12:36",
-   "asr": "15:02",
-   "maghrib": "17:23",
-   "isha": "18:46",
-   "hijri": "1 Recep 1448"
-  },
   {
    "date": "2026-12-11",
    "fajr": "06:10",
@@ -333,6 +323,16 @@
    "maghrib": "17:42",
    "isha": "19:05",
    "hijri": "3 Şaban 1448"
+  },
+  {
+   "date": "2027-01-12",
+   "fajr": "06:22",
+   "sunrise": "07:49",
+   "dhuhr": "12:51",
+   "asr": "15:22",
+   "maghrib": "17:43",
+   "isha": "19:05",
+   "hijri": "4 Şaban 1448"
   }
  ]
 }

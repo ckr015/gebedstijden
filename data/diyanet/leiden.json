@@ -2,18 +2,8 @@
  "city": "Leiden",
  "cityId": 13973,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "days": [
-  {
-   "date": "2026-12-10",
-   "fajr": "06:34",
-   "sunrise": "08:32",
-   "dhuhr": "12:40",
-   "asr": "14:17",
-   "maghrib": "16:37",
-   "isha": "18:22",
-   "hijri": "1 Recep 1448"
-  },
   {
    "date": "2026-12-11",
    "fajr": "06:35",
@@ -333,6 +323,16 @@
    "maghrib": "16:59",
    "isha": "18:42",
    "hijri": "3 Şaban 1448"
+  },
+  {
+   "date": "2027-01-12",
+   "fajr": "06:43",
+   "sunrise": "08:40",
+   "dhuhr": "12:55",
+   "asr": "14:39",
+   "maghrib": "17:00",
+   "isha": "18:43",
+   "hijri": "4 Şaban 1448"
   }
  ]
 }
