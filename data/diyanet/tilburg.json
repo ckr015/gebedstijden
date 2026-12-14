@@ -2,18 +2,8 @@
  "city": "Tilburg",
  "cityId": 13890,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "days": [
-  {
-   "date": "2026-12-11",
-   "fajr": "06:31",
-   "sunrise": "08:28",
-   "dhuhr": "12:38",
-   "asr": "14:18",
-   "maghrib": "16:37",
-   "isha": "18:21",
-   "hijri": "2 Recep 1448"
-  },
   {
    "date": "2026-12-12",
    "fajr": "06:32",
@@ -333,6 +323,16 @@
    "maghrib": "17:01",
    "isha": "18:42",
    "hijri": "4 Şaban 1448"
+  },
+  {
+   "date": "2027-01-13",
+   "fajr": "06:40",
+   "sunrise": "08:34",
+   "dhuhr": "12:53",
+   "asr": "14:41",
+   "maghrib": "17:02",
+   "isha": "18:43",
+   "hijri": "5 Şaban 1448"
   }
  ]
 }

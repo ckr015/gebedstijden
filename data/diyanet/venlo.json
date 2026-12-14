@@ -2,18 +2,8 @@
  "city": "Venlo",
  "cityId": 13898,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "days": [
-  {
-   "date": "2026-12-11",
-   "fajr": "06:27",
-   "sunrise": "08:23",
-   "dhuhr": "12:33",
-   "asr": "14:14",
-   "maghrib": "16:34",
-   "isha": "18:17",
-   "hijri": "2 Recep 1448"
-  },
   {
    "date": "2026-12-12",
    "fajr": "06:28",
@@ -333,6 +323,16 @@
    "maghrib": "16:57",
    "isha": "18:38",
    "hijri": "4 Şaban 1448"
+  },
+  {
+   "date": "2027-01-13",
+   "fajr": "06:35",
+   "sunrise": "08:29",
+   "dhuhr": "12:49",
+   "asr": "14:37",
+   "maghrib": "16:59",
+   "isha": "18:39",
+   "hijri": "5 Şaban 1448"
   }
  ]
 }

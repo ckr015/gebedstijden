@@ -2,18 +2,8 @@
  "city": "Gouda",
  "cityId": 13924,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "days": [
-  {
-   "date": "2026-12-11",
-   "fajr": "06:34",
-   "sunrise": "08:32",
-   "dhuhr": "12:39",
-   "asr": "14:17",
-   "maghrib": "16:37",
-   "isha": "18:21",
-   "hijri": "2 Recep 1448"
-  },
   {
    "date": "2026-12-12",
    "fajr": "06:35",
@@ -333,6 +323,16 @@
    "maghrib": "17:00",
    "isha": "18:43",
    "hijri": "4 Şaban 1448"
+  },
+  {
+   "date": "2027-01-13",
+   "fajr": "06:42",
+   "sunrise": "08:37",
+   "dhuhr": "12:55",
+   "asr": "14:40",
+   "maghrib": "17:02",
+   "isha": "18:44",
+   "hijri": "5 Şaban 1448"
   }
  ]
 }
