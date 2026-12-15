@@ -2,18 +2,8 @@
  "city": "Lelystad",
  "cityId": 13900,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "days": [
-  {
-   "date": "2026-12-12",
-   "fajr": "06:32",
-   "sunrise": "08:32",
-   "dhuhr": "12:37",
-   "asr": "14:12",
-   "maghrib": "16:31",
-   "isha": "18:17",
-   "hijri": "3 Recep 1448"
-  },
   {
    "date": "2026-12-13",
    "fajr": "06:33",
@@ -333,6 +323,26 @@
    "maghrib": "16:56",
    "isha": "18:40",
    "hijri": "5 Şaban 1448"
+  },
+  {
+   "date": "2027-01-14",
+   "fajr": "06:39",
+   "sunrise": "08:36",
+   "dhuhr": "12:52",
+   "asr": "14:36",
+   "maghrib": "16:58",
+   "isha": "18:41",
+   "hijri": "6 Şaban 1448"
+  },
+  {
+   "date": "2027-01-15",
+   "fajr": "06:38",
+   "sunrise": "08:35",
+   "dhuhr": "12:52",
+   "asr": "14:38",
+   "maghrib": "17:00",
+   "isha": "18:43",
+   "hijri": "7 Şaban 1448"
   }
  ]
 }

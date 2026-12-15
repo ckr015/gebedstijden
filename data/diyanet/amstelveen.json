@@ -2,18 +2,8 @@
  "city": "Amstelveen",
  "cityId": 13718,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "days": [
-  {
-   "date": "2026-12-12",
-   "fajr": "06:34",
-   "sunrise": "08:34",
-   "dhuhr": "12:39",
-   "asr": "14:15",
-   "maghrib": "16:34",
-   "isha": "18:20",
-   "hijri": "3 Recep 1448"
-  },
   {
    "date": "2026-12-13",
    "fajr": "06:35",
@@ -333,6 +323,26 @@
    "maghrib": "17:00",
    "isha": "18:43",
    "hijri": "5 Şaban 1448"
+  },
+  {
+   "date": "2027-01-14",
+   "fajr": "06:41",
+   "sunrise": "08:37",
+   "dhuhr": "12:54",
+   "asr": "14:40",
+   "maghrib": "17:01",
+   "isha": "18:44",
+   "hijri": "6 Şaban 1448"
+  },
+  {
+   "date": "2027-01-15",
+   "fajr": "06:41",
+   "sunrise": "08:37",
+   "dhuhr": "12:55",
+   "asr": "14:41",
+   "maghrib": "17:03",
+   "isha": "18:45",
+   "hijri": "7 Şaban 1448"
   }
  ]
 }
