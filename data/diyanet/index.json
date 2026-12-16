@@ -2,401 +2,401 @@
  "cities": {
   "Alkmaar": {
    "file": "alkmaar.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Almelo": {
    "file": "almelo.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Alphen aan den Rijn": {
    "file": "alphen-aan-den-rijn.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Amersfoort": {
    "file": "amersfoort.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Amstelveen": {
    "file": "amstelveen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Amsterdam": {
    "file": "amsterdam.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Apeldoorn": {
    "file": "apeldoorn.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Arnhem": {
    "file": "arnhem.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Assen": {
    "file": "assen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Bergen op Zoom": {
    "file": "bergen-op-zoom.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Breda": {
    "file": "breda.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Delft": {
    "file": "delft.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Den Helder": {
    "file": "den-helder.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Deventer": {
    "file": "deventer.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Diemen": {
    "file": "diemen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Dordrecht": {
    "file": "dordrecht.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Ede": {
    "file": "ede.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Eindhoven": {
    "file": "eindhoven.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Emmen": {
    "file": "emmen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Enschede": {
    "file": "enschede.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Gouda": {
    "file": "gouda.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Groningen": {
    "file": "groningen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Haarlem": {
    "file": "haarlem.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Heerlen": {
    "file": "heerlen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Helmond": {
    "file": "helmond.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Hilversum": {
    "file": "hilversum.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Hoofddorp": {
    "file": "hoofddorp.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Hoorn": {
    "file": "hoorn.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Leeuwarden": {
    "file": "leeuwarden.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Leiden": {
    "file": "leiden.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Lelystad": {
    "file": "lelystad.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Maastricht": {
    "file": "maastricht.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Middelburg": {
    "file": "middelburg.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Nijmegen": {
    "file": "nijmegen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Oss": {
    "file": "oss.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Purmerend": {
    "file": "purmerend.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Roermond": {
    "file": "roermond.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Rotterdam": {
    "file": "rotterdam.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Schiedam": {
    "file": "schiedam.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Sittard": {
    "file": "sittard.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Tiel": {
    "file": "tiel.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Tilburg": {
    "file": "tilburg.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Utrecht": {
    "file": "utrecht.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Veenendaal": {
    "file": "veenendaal.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Venlo": {
    "file": "venlo.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Vlaardingen": {
    "file": "vlaardingen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Waalwijk": {
    "file": "waalwijk.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Zaandam": {
    "file": "zaandam.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Zoetermeer": {
    "file": "zoetermeer.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Zwolle": {
    "file": "zwolle.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Den Bosch": {
    "file": "den-bosch.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Den Haag": {
    "file": "den-haag.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Antwerpen": {
    "file": "antwerpen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Brussel": {
    "file": "brussel.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Genk": {
    "file": "genk.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Gent": {
    "file": "gent.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Berlijn": {
    "file": "berlijn.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Duisburg": {
    "file": "duisburg.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Keulen": {
    "file": "keulen.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Ankara": {
    "file": "ankara.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "İstanbul": {
    "file": "istanbul.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Almere": {
    "file": "almere.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Hengelo": {
    "file": "hengelo.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "İzmir": {
    "file": "izmir.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Kayseri": {
    "file": "kayseri.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   },
   "Konya": {
    "file": "konya.json",
-   "fetched": "2026-12-15",
-   "from": "2026-12-13",
+   "fetched": "2026-12-16",
+   "from": "2026-12-14",
    "to": "2027-01-15"
   }
  },
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "missing": []
 }
