@@ -2,18 +2,8 @@
  "city": "Apeldoorn",
  "cityId": 13895,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-17",
  "days": [
-  {
-   "date": "2026-12-14",
-   "fajr": "06:31",
-   "sunrise": "08:31",
-   "dhuhr": "12:36",
-   "asr": "14:11",
-   "maghrib": "16:30",
-   "isha": "18:16",
-   "hijri": "5 Recep 1448"
-  },
   {
    "date": "2026-12-15",
    "fajr": "06:32",
@@ -333,6 +323,16 @@
    "maghrib": "16:59",
    "isha": "18:41",
    "hijri": "7 Şaban 1448"
+  },
+  {
+   "date": "2027-01-16",
+   "fajr": "06:35",
+   "sunrise": "08:31",
+   "dhuhr": "12:51",
+   "asr": "14:38",
+   "maghrib": "17:00",
+   "isha": "18:43",
+   "hijri": "8 Şaban 1448"
   }
  ]
 }
