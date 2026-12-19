@@ -2,18 +2,8 @@
  "city": "Hengelo",
  "cityId": 13875,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "days": [
-  {
-   "date": "2026-12-16",
-   "fajr": "06:30",
-   "sunrise": "08:30",
-   "dhuhr": "12:33",
-   "asr": "14:08",
-   "maghrib": "16:27",
-   "isha": "18:13",
-   "hijri": "7 Recep 1448"
-  },
   {
    "date": "2026-12-17",
    "fajr": "06:31",
@@ -333,6 +323,16 @@
    "maghrib": "16:59",
    "isha": "18:40",
    "hijri": "9 Şaban 1448"
+  },
+  {
+   "date": "2027-01-18",
+   "fajr": "06:31",
+   "sunrise": "08:26",
+   "dhuhr": "12:48",
+   "asr": "14:37",
+   "maghrib": "17:00",
+   "isha": "18:42",
+   "hijri": "10 Şaban 1448"
   }
  ]
 }
