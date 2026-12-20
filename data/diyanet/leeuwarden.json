@@ -2,18 +2,8 @@
  "city": "Leeuwarden",
  "cityId": 13879,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "days": [
-  {
-   "date": "2026-12-17",
-   "fajr": "06:36",
-   "sunrise": "08:39",
-   "dhuhr": "12:38",
-   "asr": "14:08",
-   "maghrib": "16:26",
-   "isha": "18:15",
-   "hijri": "8 Recep 1448"
-  },
   {
    "date": "2026-12-18",
    "fajr": "06:37",
@@ -333,6 +323,16 @@
    "maghrib": "17:00",
    "isha": "18:44",
    "hijri": "10 Şaban 1448"
+  },
+  {
+   "date": "2027-01-19",
+   "fajr": "06:35",
+   "sunrise": "08:33",
+   "dhuhr": "12:52",
+   "asr": "14:39",
+   "maghrib": "17:02",
+   "isha": "18:46",
+   "hijri": "11 Şaban 1448"
   }
  ]
 }
