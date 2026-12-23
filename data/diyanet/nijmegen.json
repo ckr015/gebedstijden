@@ -2,18 +2,8 @@
  "city": "Nijmegen",
  "cityId": 13897,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-22",
+ "fetched": "2026-12-23",
  "days": [
-  {
-   "date": "2026-12-20",
-   "fajr": "06:35",
-   "sunrise": "08:34",
-   "dhuhr": "12:39",
-   "asr": "14:15",
-   "maghrib": "16:34",
-   "isha": "18:19",
-   "hijri": "11 Recep 1448"
-  },
   {
    "date": "2026-12-21",
    "fajr": "06:36",
@@ -333,6 +323,16 @@
    "maghrib": "17:11",
    "isha": "18:50",
    "hijri": "13 Şaban 1448"
+  },
+  {
+   "date": "2027-01-22",
+   "fajr": "06:31",
+   "sunrise": "08:24",
+   "dhuhr": "12:53",
+   "asr": "14:48",
+   "maghrib": "17:13",
+   "isha": "18:52",
+   "hijri": "14 Şaban 1448"
   }
  ]
 }
