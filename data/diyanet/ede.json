@@ -2,18 +2,8 @@
  "city": "Ede",
  "cityId": 13709,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "days": [
-  {
-   "date": "2026-12-21",
-   "fajr": "06:37",
-   "sunrise": "08:36",
-   "dhuhr": "12:40",
-   "asr": "14:16",
-   "maghrib": "16:34",
-   "isha": "18:20",
-   "hijri": "12 Recep 1448"
-  },
   {
    "date": "2026-12-22",
    "fajr": "06:38",
@@ -333,6 +323,16 @@
    "maghrib": "17:12",
    "isha": "18:52",
    "hijri": "14 Şaban 1448"
+  },
+  {
+   "date": "2027-01-23",
+   "fajr": "06:31",
+   "sunrise": "08:24",
+   "dhuhr": "12:54",
+   "asr": "14:50",
+   "maghrib": "17:14",
+   "isha": "18:54",
+   "hijri": "15 Şaban 1448"
   }
  ]
 }

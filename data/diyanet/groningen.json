@@ -2,18 +2,8 @@
  "city": "Groningen",
  "cityId": 13979,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "days": [
-  {
-   "date": "2026-12-21",
-   "fajr": "06:36",
-   "sunrise": "08:39",
-   "dhuhr": "12:37",
-   "asr": "14:06",
-   "maghrib": "16:24",
-   "isha": "18:14",
-   "hijri": "12 Recep 1448"
-  },
   {
    "date": "2026-12-22",
    "fajr": "06:36",
@@ -333,6 +323,16 @@
    "maghrib": "17:04",
    "isha": "18:47",
    "hijri": "14 Şaban 1448"
+  },
+  {
+   "date": "2027-01-23",
+   "fajr": "06:29",
+   "sunrise": "08:25",
+   "dhuhr": "12:50",
+   "asr": "14:41",
+   "maghrib": "17:06",
+   "isha": "18:48",
+   "hijri": "15 Şaban 1448"
   }
  ]
 }

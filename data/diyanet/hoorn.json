@@ -2,18 +2,8 @@
  "city": "Hoorn",
  "cityId": 13878,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "days": [
-  {
-   "date": "2026-12-21",
-   "fajr": "06:41",
-   "sunrise": "08:42",
-   "dhuhr": "12:43",
-   "asr": "14:15",
-   "maghrib": "16:33",
-   "isha": "18:21",
-   "hijri": "12 Recep 1448"
-  },
   {
    "date": "2026-12-22",
    "fajr": "06:41",
@@ -333,6 +323,16 @@
    "maghrib": "17:12",
    "isha": "18:54",
    "hijri": "14 Şaban 1448"
+  },
+  {
+   "date": "2027-01-23",
+   "fajr": "06:34",
+   "sunrise": "08:29",
+   "dhuhr": "12:56",
+   "asr": "14:50",
+   "maghrib": "17:14",
+   "isha": "18:55",
+   "hijri": "15 Şaban 1448"
   }
  ]
 }
