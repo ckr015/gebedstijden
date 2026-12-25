@@ -2,18 +2,8 @@
  "city": "Vlaardingen",
  "cityId": 13962,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-24",
+ "fetched": "2026-12-25",
  "days": [
-  {
-   "date": "2026-12-22",
-   "fajr": "06:43",
-   "sunrise": "08:41",
-   "dhuhr": "12:46",
-   "asr": "14:22",
-   "maghrib": "16:41",
-   "isha": "18:26",
-   "hijri": "13 Recep 1448"
-  },
   {
    "date": "2026-12-23",
    "fajr": "06:43",
@@ -333,6 +323,16 @@
    "maghrib": "17:20",
    "isha": "18:59",
    "hijri": "15 Şaban 1448"
+  },
+  {
+   "date": "2027-01-24",
+   "fajr": "06:35",
+   "sunrise": "08:27",
+   "dhuhr": "13:00",
+   "asr": "14:57",
+   "maghrib": "17:22",
+   "isha": "19:01",
+   "hijri": "16 Şaban 1448"
   }
  ]
 }
