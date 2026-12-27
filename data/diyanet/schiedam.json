@@ -2,18 +2,8 @@
  "city": "Schiedam",
  "cityId": 13948,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "days": [
-  {
-   "date": "2026-12-24",
-   "fajr": "06:43",
-   "sunrise": "08:42",
-   "dhuhr": "12:47",
-   "asr": "14:23",
-   "maghrib": "16:41",
-   "isha": "18:27",
-   "hijri": "15 Recep 1448"
-  },
   {
    "date": "2026-12-25",
    "fajr": "06:44",
@@ -333,6 +323,16 @@
    "maghrib": "17:23",
    "isha": "19:02",
    "hijri": "17 Şaban 1448"
+  },
+  {
+   "date": "2027-01-26",
+   "fajr": "06:33",
+   "sunrise": "08:25",
+   "dhuhr": "13:00",
+   "asr": "15:00",
+   "maghrib": "17:25",
+   "isha": "19:03",
+   "hijri": "18 Şaban 1448"
   }
  ]
 }
