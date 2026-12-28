@@ -2,18 +2,8 @@
  "city": "Zaandam",
  "cityId": 13712,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "days": [
-  {
-   "date": "2026-12-25",
-   "fajr": "06:43",
-   "sunrise": "08:43",
-   "dhuhr": "12:45",
-   "asr": "14:19",
-   "maghrib": "16:38",
-   "isha": "18:24",
-   "hijri": "16 Recep 1448"
-  },
   {
    "date": "2026-12-26",
    "fajr": "06:43",
@@ -333,6 +323,16 @@
    "maghrib": "17:21",
    "isha": "19:01",
    "hijri": "18 Şaban 1448"
+  },
+  {
+   "date": "2027-01-27",
+   "fajr": "06:31",
+   "sunrise": "08:23",
+   "dhuhr": "12:58",
+   "asr": "14:57",
+   "maghrib": "17:23",
+   "isha": "19:02",
+   "hijri": "19 Şaban 1448"
   }
  ]
 }
