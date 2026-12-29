@@ -2,18 +2,8 @@
  "city": "Almere",
  "cityId": 13906,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "days": [
-  {
-   "date": "2026-12-26",
-   "fajr": "06:42",
-   "sunrise": "08:42",
-   "dhuhr": "12:45",
-   "asr": "14:19",
-   "maghrib": "16:37",
-   "isha": "18:24",
-   "hijri": "17 Recep 1448"
-  },
   {
    "date": "2026-12-27",
    "fajr": "06:42",
@@ -333,6 +323,16 @@
    "maghrib": "17:22",
    "isha": "19:01",
    "hijri": "19 Şaban 1448"
+  },
+  {
+   "date": "2027-01-28",
+   "fajr": "06:28",
+   "sunrise": "08:20",
+   "dhuhr": "12:57",
+   "asr": "14:58",
+   "maghrib": "17:24",
+   "isha": "19:03",
+   "hijri": "20 Şaban 1448"
   }
  ]
 }
