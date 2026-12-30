@@ -2,18 +2,8 @@
  "city": "Helmond",
  "cityId": 13929,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "days": [
-  {
-   "date": "2026-12-27",
-   "fajr": "06:39",
-   "sunrise": "08:36",
-   "dhuhr": "12:43",
-   "asr": "14:22",
-   "maghrib": "16:41",
-   "isha": "18:24",
-   "hijri": "18 Recep 1448"
-  },
   {
    "date": "2026-12-28",
    "fajr": "06:39",
@@ -333,6 +323,16 @@
    "maghrib": "17:25",
    "isha": "19:02",
    "hijri": "20 Şaban 1448"
+  },
+  {
+   "date": "2027-01-29",
+   "fajr": "06:25",
+   "sunrise": "08:14",
+   "dhuhr": "12:55",
+   "asr": "15:00",
+   "maghrib": "17:27",
+   "isha": "19:03",
+   "hijri": "21 Şaban 1448"
   }
  ]
 }
