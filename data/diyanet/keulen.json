@@ -2,18 +2,8 @@
  "city": "Keulen",
  "cityId": 11019,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "days": [
-  {
-   "date": "2026-12-28",
-   "fajr": "06:33",
-   "sunrise": "08:28",
-   "dhuhr": "12:39",
-   "asr": "14:20",
-   "maghrib": "16:39",
-   "isha": "18:21",
-   "hijri": "19 Recep 1448"
-  },
   {
    "date": "2026-12-29",
    "fajr": "06:33",
@@ -333,6 +323,16 @@
    "maghrib": "17:24",
    "isha": "18:59",
    "hijri": "21 Şaban 1448"
+  },
+  {
+   "date": "2027-01-30",
+   "fajr": "06:18",
+   "sunrise": "08:06",
+   "dhuhr": "12:50",
+   "asr": "14:59",
+   "maghrib": "17:25",
+   "isha": "19:00",
+   "hijri": "22 Şaban 1448"
   }
  ]
 }
