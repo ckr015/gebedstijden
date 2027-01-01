@@ -2,18 +2,8 @@
  "city": "Haarlem",
  "cityId": 13877,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "days": [
-  {
-   "date": "2026-12-29",
-   "fajr": "06:45",
-   "sunrise": "08:45",
-   "dhuhr": "12:48",
-   "asr": "14:23",
-   "maghrib": "16:42",
-   "isha": "18:28",
-   "hijri": "20 Recep 1448"
-  },
   {
    "date": "2026-12-30",
    "fajr": "06:45",
@@ -333,6 +323,16 @@
    "maghrib": "17:30",
    "isha": "19:08",
    "hijri": "22 Şaban 1448"
+  },
+  {
+   "date": "2027-01-31",
+   "fajr": "06:27",
+   "sunrise": "08:18",
+   "dhuhr": "13:00",
+   "asr": "15:04",
+   "maghrib": "17:31",
+   "isha": "19:10",
+   "hijri": "23 Şaban 1448"
   }
  ]
 }
