@@ -2,18 +2,8 @@
  "city": "Tiel",
  "cityId": 13957,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "days": [
-  {
-   "date": "2026-12-30",
-   "fajr": "06:41",
-   "sunrise": "08:39",
-   "dhuhr": "12:46",
-   "asr": "14:23",
-   "maghrib": "16:42",
-   "isha": "18:27",
-   "hijri": "21 Recep 1448"
-  },
   {
    "date": "2026-12-31",
    "fajr": "06:41",
@@ -333,6 +323,16 @@
    "maghrib": "17:30",
    "isha": "19:07",
    "hijri": "23 Şaban 1448"
+  },
+  {
+   "date": "2027-02-01",
+   "fajr": "06:22",
+   "sunrise": "08:12",
+   "dhuhr": "12:57",
+   "asr": "15:04",
+   "maghrib": "17:32",
+   "isha": "19:08",
+   "hijri": "24 Şaban 1448"
   }
  ]
 }

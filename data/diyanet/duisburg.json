@@ -2,18 +2,8 @@
  "city": "Duisburg",
  "cityId": 11007,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "days": [
-  {
-   "date": "2026-12-30",
-   "fajr": "06:35",
-   "sunrise": "08:32",
-   "dhuhr": "12:40",
-   "asr": "14:20",
-   "maghrib": "16:39",
-   "isha": "18:22",
-   "hijri": "21 Recep 1448"
-  },
   {
    "date": "2026-12-31",
    "fajr": "06:35",
@@ -333,6 +323,16 @@
    "maghrib": "17:26",
    "isha": "19:02",
    "hijri": "23 Şaban 1448"
+  },
+  {
+   "date": "2027-02-01",
+   "fajr": "06:17",
+   "sunrise": "08:05",
+   "dhuhr": "12:51",
+   "asr": "15:00",
+   "maghrib": "17:28",
+   "isha": "19:03",
+   "hijri": "24 Şaban 1448"
   }
  ]
 }

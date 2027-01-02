@@ -2,18 +2,8 @@
  "city": "Hoofddorp",
  "cityId": 13931,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "days": [
-  {
-   "date": "2026-12-30",
-   "fajr": "06:44",
-   "sunrise": "08:44",
-   "dhuhr": "12:48",
-   "asr": "14:24",
-   "maghrib": "16:43",
-   "isha": "18:29",
-   "hijri": "21 Recep 1448"
-  },
   {
    "date": "2026-12-31",
    "fajr": "06:45",
@@ -333,6 +323,16 @@
    "maghrib": "17:31",
    "isha": "19:09",
    "hijri": "23 Şaban 1448"
+  },
+  {
+   "date": "2027-02-01",
+   "fajr": "06:25",
+   "sunrise": "08:16",
+   "dhuhr": "13:00",
+   "asr": "15:06",
+   "maghrib": "17:33",
+   "isha": "19:11",
+   "hijri": "24 Şaban 1448"
   }
  ]
 }

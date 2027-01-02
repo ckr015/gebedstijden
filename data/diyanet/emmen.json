@@ -2,18 +2,8 @@
  "city": "Emmen",
  "cityId": 13880,
  "source": "Diyanet İşleri Başkanlığı",
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "days": [
-  {
-   "date": "2026-12-30",
-   "fajr": "06:37",
-   "sunrise": "08:38",
-   "dhuhr": "12:40",
-   "asr": "14:13",
-   "maghrib": "16:32",
-   "isha": "18:19",
-   "hijri": "21 Recep 1448"
-  },
   {
    "date": "2026-12-31",
    "fajr": "06:37",
@@ -333,6 +323,16 @@
    "maghrib": "17:21",
    "isha": "19:00",
    "hijri": "23 Şaban 1448"
+  },
+  {
+   "date": "2027-02-01",
+   "fajr": "06:17",
+   "sunrise": "08:09",
+   "dhuhr": "12:51",
+   "asr": "14:55",
+   "maghrib": "17:23",
+   "isha": "19:02",
+   "hijri": "24 Şaban 1448"
   }
  ]
 }
